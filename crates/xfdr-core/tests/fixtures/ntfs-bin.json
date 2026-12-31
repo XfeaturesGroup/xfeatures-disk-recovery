@@ -1,0 +1,30 @@
+[
+ {
+  "path": "Users/Анна/Desktop/отпуск.jpg",
+  "size": 70000,
+  "sha256": "c8b57f7ca1f676eaf3476422ba416d8c87be9e33675145038d6d0bf5bee8d655",
+  "deleted": false,
+  "fragmented": false
+ },
+ {
+  "path": "Work/Project/plan.txt",
+  "size": 300,
+  "sha256": "8e7c2a421ec1e109ec3874ac85be91eaa7787ca019d4e229fdd8d23e3e9da25e",
+  "deleted": false,
+  "fragmented": false
+ },
+ {
+  "path": "Work/Project/deep/data.bin",
+  "size": 33000,
+  "sha256": "0e18b8b2ec9c4d795759a53b6026fdebcafb17b22b443d6764a8a24fdcbe8cc0",
+  "deleted": false,
+  "fragmented": false
+ },
+ {
+  "path": "Work/база.dat",
+  "size": 90000,
+  "sha256": "d7d67fd2d9a4cd0e297a6422e9ed7241d41b0c0b2d368c8edd66eaf0361e6444",
+  "deleted": true,
+  "fragmented": false
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "path": "keep/alive.txt",
+  "size": 3000,
+  "sha256": "2eba5c6969ee0ec329114fca42fa869fd4df89621950d9afbb471ede520d1c50",
+  "deleted": false,
+  "fragmented": false
+ },
+ {
+  "path": "keep/alive.bin",
+  "size": 60000,
+  "sha256": "9501e2d9b88124ce36c1310301c9752e8ab532e54fa391d30ab9791d60a03b51",
+  "deleted": false,
+  "fragmented": false
+ },
+ {
+  "path": "note.txt",
+  "size": 31,
+  "sha256": "9eb5e5f5bdcfcb40ac1dece0a8cd8aa5eef59f5262feb9c742679ea5e9a77604",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "docs/readme.txt",
+  "size": 300,
+  "sha256": "9f71494476deec3cba95e38ef5bd7347bc3491764fb711be634111ca64510e12",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "docs/report-2026.txt",
+  "size": 20000,
+  "sha256": "c052952da2fe2f1958d073fcdb886ee8ef0538cc5884ef4e3631badb4646331a",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "docs/keep-me.txt",
+  "size": 5000,
+  "sha256": "8b276d0d199caf1548c9d2d62685d88910b723b47a04d2a3595855cb0de9bf55",
+  "deleted": false,
+  "fragmented": false
+ },
+ {
+  "path": "docs/Отчёт за год.txt",
+  "size": 9000,
+  "sha256": "47c69bb82933d9e180c8fa9a73e27a15b8c16bd59d6fb883524c4ba358aae2c0",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "docs/a rather long file name that does not fit into eight plus three characters.txt",
+  "size": 7777,
+  "sha256": "a33e7cc3230866b257a97a64a115a8b35f3eb7407b34742da834186cd481be1f",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "project/src/main.rs",
+  "size": 4000,
+  "sha256": "87ce9581c0f1b84c4063f38bffc38f8516b08e46b458ccb7a44bb3c128276551",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "project/src/deep/nested/data.bin",
+  "size": 70001,
+  "sha256": "f7bf165f111c052bb11c60674d4f6703e64ebaf99b90c480ceb4c4e5aa6b706f",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "project/日本語.txt",
+  "size": 1500,
+  "sha256": "a3b85b628b009045d7cc05fe91fd4ff5f6fdcc2d78207830e29ef8502422effb",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "project/empty.txt",
+  "size": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "exact.bin",
+  "size": 65536,
+  "sha256": "97d20438561116864c909da482ffd059896d8597b359f33801a58c7be0c1dbd8",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "media/image.png",
+  "size": 3198,
+  "sha256": "06fa4dd06c3dbbc227e60cc3e22b4db5fefaae57affd0c7c452aedf404ec88b1",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "media/letter.docx",
+  "size": 3371,
+  "sha256": "5ba71900a29bc5a0ff610f1d3ea7c8da34456ca246183670a975365a4c62f982",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "media/paper.pdf",
+  "size": 480,
+  "sha256": "3f5626681337e434ad9a736bb39d072e032f2fac5060a5682f652cec5b70d666",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "media/photo.jpg",
+  "size": 4712,
+  "sha256": "248ac31f53c9d943afc069947b2cf57befb42fe0864c43b82e7d9b5c997da573",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "media/sound.wav",
+  "size": 12044,
+  "sha256": "57e346c9de13841866c178c6721ccbfa4a88c9a0605cef195d856b1193af29e2",
+  "deleted": true,
+  "fragmented": false
+ },
+ {
+  "path": "frag-a.bin",
+  "size": 96000,
+  "sha256": "1d5dc160166d6625e3559fa29b05aed27b84a3f00eb68e80297c2afcfbb1af34",
+  "deleted": true,
+  "fragmented": true
+ },
+ {
+  "path": "frag-b.bin",
+  "size": 96000,
+  "sha256": "f345b557cf52a92c1c529d58326e31447cad3b700be2dd962a195d67014cd86c",
+  "deleted": false,
+  "fragmented": true
+ }
+]

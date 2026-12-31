@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.zst binary
+*.ico binary
+*.jpg binary
+*.png binary
+*.woff2 binary
+crates/xfdr-core/tests/fixtures/** binary
+crates/xfdr/assets/web/** -text linguist-generated

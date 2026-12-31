@@ -1,0 +1,1238 @@
+# What the engine says, in the languages other than English and Russian.
+#
+# A line is an English sentence exactly as it stands in the code; the lines
+# under it begin with two spaces and a code of a language. {} is filled in the
+# order of the code. The tests name every sentence that is missing.
+
+file|files
+  de Datei|Dateien
+  es archivo|archivos
+  fr fichier|fichiers
+  it file|file
+  pl plik|pliki|plików
+  pt arquivo|arquivos
+  tr dosya
+  uk файл|файли|файлів
+  zh 个文件
+  ja 件のファイル
+Photos
+  de Fotos
+  es Fotos
+  fr Photos
+  it Foto
+  pl Zdjęcia
+  pt Fotos
+  tr Fotoğraflar
+  uk Фото
+  zh 照片
+  ja 写真
+Videos
+  de Videos
+  es Vídeos
+  fr Vidéos
+  it Video
+  pl Filmy
+  pt Vídeos
+  tr Videolar
+  uk Відео
+  zh 视频
+  ja 動画
+Documents
+  de Dokumente
+  es Documentos
+  fr Documents
+  it Documenti
+  pl Dokumenty
+  pt Documentos
+  tr Belgeler
+  uk Документи
+  zh 文档
+  ja 文書
+Sound
+  de Audio
+  es Audio
+  fr Audio
+  it Audio
+  pl Dźwięk
+  pt Áudio
+  tr Ses
+  uk Звук
+  zh 音频
+  ja 音声
+Mail
+  de E-Mail
+  es Correo
+  fr Courrier
+  it Posta
+  pl Poczta
+  pt E-mail
+  tr E-posta
+  uk Пошта
+  zh 邮件
+  ja メール
+Archives and backups
+  de Archive und Sicherungen
+  es Archivos comprimidos y copias
+  fr Archives et sauvegardes
+  it Archivi e backup
+  pl Archiwa i kopie
+  pt Compactados e backups
+  tr Arşivler ve yedekler
+  uk Архіви та копії
+  zh 压缩包和备份
+  ja アーカイブとバックアップ
+Code and data
+  de Code und Daten
+  es Código y datos
+  fr Code et données
+  it Codice e dati
+  pl Kod i dane
+  pt Código e dados
+  tr Kod ve veriler
+  uk Код і дані
+  zh 代码和数据
+  ja コードとデータ
+Programs
+  de Programme
+  es Programas
+  fr Programmes
+  it Programmi
+  pl Programy
+  pt Programas
+  tr Programlar
+  uk Програми
+  zh 程序
+  ja プログラム
+Other
+  de Sonstiges
+  es Otros
+  fr Autres
+  it Altro
+  pl Inne
+  pt Outros
+  tr Diğer
+  uk Інше
+  zh 其他
+  ja その他
+name only
+  de nur der Name
+  es solo el nombre
+  fr nom seul
+  it solo il nome
+  pl tylko nazwa
+  pt só o nome
+  tr yalnızca adı
+  uk лише ім’я
+  zh 仅剩文件名
+  ja 名前のみ
+intact
+  de unversehrt
+  es intacto
+  fr intact
+  it integro
+  pl cały
+  pt intacto
+  tr sağlam
+  uk цілий
+  zh 完好
+  ja 破損なし
+doubtful
+  de fraglich
+  es dudoso
+  fr incertain
+  it incerto
+  pl niepewny
+  pt duvidoso
+  tr şüpheli
+  uk під питанням
+  zh 存疑
+  ja 要確認
+damaged
+  de beschädigt
+  es dañado
+  fr endommagé
+  it danneggiato
+  pl uszkodzony
+  pt danificado
+  tr hasarlı
+  uk пошкоджений
+  zh 已损坏
+  ja 破損
+Access to {} is denied: only a program with administrator rights can read a whole disk.
+  de Kein Zugriff auf {}: Einen ganzen Datenträger kann nur ein Programm mit Administratorrechten lesen.
+  es No hay acceso a {}: solo un programa con derechos de administrador puede leer un disco entero.
+  fr Accès refusé à {} : seul un programme avec les droits d’administrateur peut lire un disque entier.
+  it Accesso a {} negato: solo un programma con diritti di amministratore può leggere un disco intero.
+  pl Brak dostępu do {}: cały dysk może odczytać tylko program z uprawnieniami administratora.
+  pt Sem acesso a {}: só um programa com direitos de administrador pode ler um disco inteiro.
+  tr {} için erişim yok: Bir diskin tamamını yalnızca yönetici haklarına sahip bir program okuyabilir.
+  uk Немає доступу до {}: прочитати диск повністю може лише програма з правами адміністратора.
+  zh 无法访问 {}：只有具有管理员权限的程序才能读取整个磁盘。
+  ja {} にアクセスできません。ディスク全体を読み取れるのは管理者権限のあるプログラムだけです。
+{} not found
+  de {} wurde nicht gefunden
+  es No se encuentra {}
+  fr {} est introuvable
+  it {} non trovato
+  pl Nie znaleziono: {}
+  pt {} não foi encontrado
+  tr {} bulunamadı
+  uk Не знайдено: {}
+  zh 找不到 {}
+  ja {} が見つかりません
+Damaged: {}
+  de Beschädigt: {}
+  es Dañado: {}
+  fr Endommagé : {}
+  it Danneggiato: {}
+  pl Uszkodzone: {}
+  pt Danificado: {}
+  tr Hasarlı: {}
+  uk Пошкоджено: {}
+  zh 已损坏：{}
+  ja 破損しています: {}
+The disk has disappeared: check the cable.
+  de Der Datenträger ist verschwunden: Prüfen Sie das Kabel.
+  es El disco ha desaparecido: compruebe el cable.
+  fr Le disque a disparu : vérifiez le câble.
+  it Il disco è scomparso: controlla il cavo.
+  pl Dysk zniknął: sprawdź kabel.
+  pt O disco sumiu: verifique o cabo.
+  tr Disk kayboldu: Kabloyu kontrol edin.
+  uk Диск зник: перевірте кабель.
+  zh 磁盘已断开：请检查数据线。
+  ja ディスクが見えなくなりました。ケーブルを確認してください。
+Stopped.
+  de Angehalten.
+  es Detenido.
+  fr Arrêté.
+  it Interrotto.
+  pl Zatrzymano.
+  pt Interrompido.
+  tr Durduruldu.
+  uk Зупинено.
+  zh 已停止。
+  ja 停止しました。
+An error inside the program: {}
+  de Fehler im Programm: {}
+  es Error dentro del programa: {}
+  fr Erreur dans le programme : {}
+  it Errore nel programma: {}
+  pl Błąd wewnątrz programu: {}
+  pt Erro dentro do programa: {}
+  tr Program içinde hata: {}
+  uk Помилка всередині програми: {}
+  zh 程序内部错误：{}
+  ja プログラム内部のエラー: {}
+There is no such file or folder.
+  de Diese Datei oder diesen Ordner gibt es nicht.
+  es No existe ese archivo o carpeta.
+  fr Ce fichier ou ce dossier n’existe pas.
+  it Questo file o questa cartella non esiste.
+  pl Nie ma takiego pliku ani folderu.
+  pt Esse arquivo ou pasta não existe.
+  tr Böyle bir dosya veya klasör yok.
+  uk Такого файлу або папки немає.
+  zh 没有这个文件或文件夹。
+  ja そのファイルまたはフォルダーはありません。
+The system gives no access here.
+  de Das System erlaubt hier keinen Zugriff.
+  es El sistema no permite el acceso aquí.
+  fr Le système refuse l’accès à cet endroit.
+  it Il sistema non consente l’accesso qui.
+  pl System nie daje tu dostępu.
+  pt O sistema não permite o acesso aqui.
+  tr Sistem buraya erişim vermiyor.
+  uk Система не дає сюди доступу.
+  zh 系统不允许访问此处。
+  ja ここへのアクセスはシステムに拒否されました。
+There is a file with this name already.
+  de Eine Datei mit diesem Namen gibt es schon.
+  es Ya hay un archivo con ese nombre.
+  fr Un fichier porte déjà ce nom.
+  it Esiste già un file con questo nome.
+  pl Plik o tej nazwie już istnieje.
+  pt Já existe um arquivo com esse nome.
+  tr Bu adda bir dosya zaten var.
+  uk Файл із таким ім’ям уже є.
+  zh 已有同名文件。
+  ja 同じ名前のファイルが既にあります。
+The disk is full.
+  de Der Datenträger ist voll.
+  es El disco está lleno.
+  fr Le disque est plein.
+  it Il disco è pieno.
+  pl Dysk jest pełny.
+  pt O disco está cheio.
+  tr Disk dolu.
+  uk На диску закінчилося місце.
+  zh 磁盘已满。
+  ja ディスクがいっぱいです。
+Nothing can be written to this disk: it is read-only.
+  de Auf diesen Datenträger kann nichts geschrieben werden: Er ist schreibgeschützt.
+  es No se puede escribir nada en este disco: es de solo lectura.
+  fr Impossible d’écrire sur ce disque : il est en lecture seule.
+  it Su questo disco non si può scrivere: è di sola lettura.
+  pl Na tym dysku nie można nic zapisać: jest tylko do odczytu.
+  pt Não é possível gravar neste disco: ele é somente leitura.
+  tr Bu diske yazılamaz: salt okunur.
+  uk На цей диск нічого не записати: він лише для читання.
+  zh 无法写入此磁盘：它是只读的。
+  ja このディスクは読み取り専用のため、書き込めません。
+The file is too large for this disk. FAT32 holds no files over 4 GB.
+  de Die Datei ist zu groß für diesen Datenträger. FAT32 fasst keine Dateien über 4 GB.
+  es El archivo es demasiado grande para este disco. FAT32 no admite archivos de más de 4 GB.
+  fr Le fichier est trop gros pour ce disque. FAT32 n’accepte pas les fichiers de plus de 4 Go.
+  it Il file è troppo grande per questo disco. FAT32 non accetta file oltre 4 GB.
+  pl Plik jest za duży na ten dysk. FAT32 nie mieści plików większych niż 4 GB.
+  pt O arquivo é grande demais para este disco. O FAT32 não aceita arquivos acima de 4 GB.
+  tr Dosya bu disk için çok büyük. FAT32, 4 GB’tan büyük dosyaları tutamaz.
+  uk Файл завеликий для цього диска. На FAT32 не буває файлів понад 4 ГБ.
+  zh 文件对此磁盘来说太大。FAT32 不支持超过 4 GB 的文件。
+  ja このディスクには大きすぎるファイルです。FAT32 では 4 GB を超えるファイルを保存できません。
+A folder is needed here, and this is a file.
+  de Hier wird ein Ordner gebraucht, das ist aber eine Datei.
+  es Aquí hace falta una carpeta, y esto es un archivo.
+  fr Il faut ici un dossier, or c’est un fichier.
+  it Qui serve una cartella, ma questo è un file.
+  pl Tu potrzebny jest folder, a to jest plik.
+  pt Aqui é preciso uma pasta, e isto é um arquivo.
+  tr Burada klasör gerekiyor, bu ise bir dosya.
+  uk Тут потрібна папка, а це файл.
+  zh 这里需要文件夹，而这是一个文件。
+  ja フォルダーが必要ですが、これはファイルです。
+{} belongs to the system: devices are kept there, not files. Choose an ordinary folder.
+  de {} gehört dem System: Dort liegen Geräte und keine Dateien. Wählen Sie einen gewöhnlichen Ordner.
+  es {} pertenece al sistema: ahí hay dispositivos, no archivos. Elija una carpeta normal.
+  fr {} appartient au système : on y trouve des périphériques, pas des fichiers. Choisissez un dossier ordinaire.
+  it {} appartiene al sistema: lì ci sono dispositivi, non file. Scegli una cartella normale.
+  pl {} należy do systemu: są tam urządzenia, a nie pliki. Wybierz zwykły folder.
+  pt {} pertence ao sistema: lá ficam dispositivos, não arquivos. Escolha uma pasta comum.
+  tr {} sisteme ait: Orada dosyalar değil aygıtlar bulunur. Sıradan bir klasör seçin.
+  uk {} належить системі: там пристрої, а не файли. Виберіть звичайну папку.
+  zh {} 属于系统：那里存放的是设备而不是文件。请选择普通文件夹。
+  ja {} はシステム用の場所で、ファイルではなくデバイスが置かれています。通常のフォルダーを選んでください。
+{} is on the very disk the files disappeared from. Writing there would destroy them for good. Choose a folder on another disk.
+  de {} liegt auf genau dem Datenträger, von dem die Dateien verschwunden sind. Dort zu schreiben würde sie endgültig zerstören. Wählen Sie einen Ordner auf einem anderen Datenträger.
+  es {} está en el mismo disco del que desaparecieron los archivos. Escribir ahí los destruiría para siempre. Elija una carpeta en otro disco.
+  fr {} se trouve sur le disque même d’où les fichiers ont disparu. Y écrire les détruirait pour de bon. Choisissez un dossier sur un autre disque.
+  it {} si trova proprio sul disco da cui sono spariti i file. Scrivere lì li distruggerebbe per sempre. Scegli una cartella su un altro disco.
+  pl {} leży na tym samym dysku, z którego zniknęły pliki. Zapis zniszczyłby je na zawsze. Wybierz folder na innym dysku.
+  pt {} fica no mesmo disco de onde os arquivos sumiram. Gravar ali os destruiria para sempre. Escolha uma pasta em outro disco.
+  tr {}, dosyaların kaybolduğu diskin üzerinde. Oraya yazmak onları tamamen yok eder. Başka bir diskte klasör seçin.
+  uk {} лежить на тому самому диску, з якого зникли файли. Запис туди знищить їх назавжди. Виберіть папку на іншому диску.
+  zh {} 就在丢失文件的那个磁盘上。向那里写入会彻底毁掉这些文件。请选择其他磁盘上的文件夹。
+  ja {} はファイルが消えたディスク上にあります。そこに書き込むと、ファイルは永久に失われます。別のディスクのフォルダーを選んでください。
+It is not clear which disk {} is on: writing there may destroy deleted files. Choose a folder on another disk.
+  de Es ist unklar, auf welchem Datenträger {} liegt: Dort zu schreiben kann gelöschte Dateien zerstören. Wählen Sie einen Ordner auf einem anderen Datenträger.
+  es No está claro en qué disco está {}: escribir ahí puede destruir archivos borrados. Elija una carpeta en otro disco.
+  fr On ne sait pas sur quel disque se trouve {} : y écrire peut détruire des fichiers supprimés. Choisissez un dossier sur un autre disque.
+  it Non è chiaro su quale disco si trovi {}: scrivere lì può distruggere i file eliminati. Scegli una cartella su un altro disco.
+  pl Nie wiadomo, na którym dysku jest {}: zapis może zniszczyć usunięte pliki. Wybierz folder na innym dysku.
+  pt Não está claro em qual disco fica {}: gravar ali pode destruir arquivos excluídos. Escolha uma pasta em outro disco.
+  tr {} hangi diskte, belli değil: Oraya yazmak silinen dosyaları yok edebilir. Başka bir diskte klasör seçin.
+  uk Незрозуміло, на якому диску {}: запис туди може знищити видалені файли. Виберіть папку на іншому диску.
+  zh 无法确定 {} 在哪个磁盘上：向那里写入可能会毁掉已删除的文件。请选择其他磁盘上的文件夹。
+  ja {} がどのディスクにあるか分かりません。書き込むと削除されたファイルが失われるおそれがあります。別のディスクのフォルダーを選んでください。
+Not enough room: {} needed, {} free.
+  de Zu wenig Platz: {} nötig, {} frei.
+  es No hay sitio suficiente: hacen falta {} y hay {} libres.
+  fr Pas assez de place : il faut {}, {} de libre.
+  it Spazio insufficiente: servono {}, liberi {}.
+  pl Za mało miejsca: potrzeba {}, wolne {}.
+  pt Falta espaço: são necessários {}, há {} livres.
+  tr Yeterli yer yok: {} gerekli, {} boş.
+  uk Бракує місця: потрібно {}, вільно {}.
+  zh 空间不足：需要 {}，可用 {}。
+  ja 空き容量が足りません。必要: {}、空き: {}。
+{} is a device, not a file.
+  de {} ist ein Gerät und keine Datei.
+  es {} es un dispositivo, no un archivo.
+  fr {} est un périphérique, pas un fichier.
+  it {} è un dispositivo, non un file.
+  pl {} to urządzenie, a nie plik.
+  pt {} é um dispositivo, não um arquivo.
+  tr {} bir aygıt, dosya değil.
+  uk {}: це пристрій, а не файл.
+  zh {} 是设备，不是文件。
+  ja {} はファイルではなくデバイスです。
+{} is not an ordinary file.
+  de {} ist keine gewöhnliche Datei.
+  es {} no es un archivo normal.
+  fr {} n’est pas un fichier ordinaire.
+  it {} non è un file normale.
+  pl {} nie jest zwykłym plikiem.
+  pt {} não é um arquivo comum.
+  tr {} sıradan bir dosya değil.
+  uk {}: це не звичайний файл.
+  zh {} 不是普通文件。
+  ja {} は通常のファイルではありません。
+{} is not the map of an image.
+  de {} ist keine Karte eines Abbilds.
+  es {} no es el mapa de una imagen.
+  fr {} n’est pas la carte d’une image.
+  it {} non è la mappa di un’immagine.
+  pl {} nie jest mapą obrazu.
+  pt {} não é o mapa de uma imagem.
+  tr {} bir disk görüntüsünün haritası değil.
+  uk {}: це не карта образу.
+  zh {} 不是映像的进度表。
+  ja {} はイメージのマップではありません。
+{} was made from another disk: the size differs.
+  de {} stammt von einem anderen Datenträger: Die Größe stimmt nicht überein.
+  es {} se hizo de otro disco: el tamaño no coincide.
+  fr {} provient d’un autre disque : la taille diffère.
+  it {} proviene da un altro disco: la dimensione è diversa.
+  pl {} pochodzi z innego dysku: rozmiar się nie zgadza.
+  pt {} foi feita de outro disco: o tamanho é diferente.
+  tr {} başka bir diskten alınmış: boyutu farklı.
+  uk {} знято з іншого диска: розмір не збігається.
+  zh {} 来自另一个磁盘：大小不同。
+  ja {} は別のディスクから作られています。サイズが違います。
+{} is there already. Go on with that image or choose another name.
+  de {} gibt es schon. Setzen Sie jenes Abbild fort oder wählen Sie einen anderen Namen.
+  es {} ya existe. Continúe esa imagen o elija otro nombre.
+  fr {} existe déjà. Continuez cette image ou choisissez un autre nom.
+  it {} esiste già. Continua quell’immagine o scegli un altro nome.
+  pl {} już istnieje. Kontynuuj tamten obraz albo wybierz inną nazwę.
+  pt {} já existe. Continue aquela imagem ou escolha outro nome.
+  tr {} zaten var. O görüntüye devam edin veya başka bir ad seçin.
+  uk {} уже є. Продовжте той образ або виберіть інше ім’я.
+  zh {} 已存在。请继续那个映像或换一个名称。
+  ja {} は既にあります。そのイメージを続けるか、別の名前を選んでください。
+A file of {} cannot be made there: {}. FAT32 holds no files over 4 GB; NTFS, exFAT and ext4 do.
+  de Eine Datei mit {} lässt sich dort nicht anlegen: {}. FAT32 fasst keine Dateien über 4 GB; NTFS, exFAT und ext4 schon.
+  es Ahí no se puede crear un archivo de {}: {}. FAT32 no admite archivos de más de 4 GB; NTFS, exFAT y ext4 sí.
+  fr Impossible d’y créer un fichier de {} : {}. FAT32 n’accepte pas les fichiers de plus de 4 Go ; NTFS, exFAT et ext4 oui.
+  it Lì non si può creare un file di {}: {}. FAT32 non accetta file oltre 4 GB; NTFS, exFAT ed ext4 sì.
+  pl Nie można tam utworzyć pliku o rozmiarze {}: {}. FAT32 nie mieści plików większych niż 4 GB, a NTFS, exFAT i ext4 tak.
+  pt Não é possível criar ali um arquivo de {}: {}. O FAT32 não aceita arquivos acima de 4 GB; NTFS, exFAT e ext4 aceitam.
+  tr Orada {} boyutunda dosya oluşturulamıyor: {}. FAT32, 4 GB’tan büyük dosyaları tutamaz; NTFS, exFAT ve ext4 tutar.
+  uk Файл на {} там не створити: {}. На FAT32 не буває файлів понад 4 ГБ, а на NTFS, exFAT і ext4 бувають.
+  zh 无法在那里创建 {} 的文件：{}。FAT32 不支持超过 4 GB 的文件，NTFS、exFAT 和 ext4 支持。
+  ja そこには {} のファイルを作れません: {}。FAT32 では 4 GB を超えるファイルを保存できませんが、NTFS、exFAT、ext4 なら保存できます。
+{} could not be read
+  de {} nicht lesbar
+  es No se han podido leer {}
+  fr {} illisibles
+  it Non letti: {}
+  pl Nie odczytano: {}
+  pt Não foi possível ler {}
+  tr {} okunamadı
+  uk Не прочитано: {}
+  zh {} 无法读取
+  ja {} を読み取れませんでした
+The disk with the image is full. Free some space and go on with the image.
+  de Der Datenträger mit dem Abbild ist voll. Schaffen Sie Platz und setzen Sie das Abbild fort.
+  es El disco con la imagen está lleno. Libere espacio y continúe la imagen.
+  fr Le disque de l’image est plein. Libérez de la place et continuez l’image.
+  it Il disco con l’immagine è pieno. Libera spazio e continua l’immagine.
+  pl Dysk z obrazem jest pełny. Zwolnij miejsce i kontynuuj obraz.
+  pt O disco com a imagem está cheio. Libere espaço e continue a imagem.
+  tr Görüntünün bulunduğu disk dolu. Yer açın ve görüntüye devam edin.
+  uk На диску з образом закінчилося місце. Звільніть його і продовжте образ.
+  zh 存放映像的磁盘已满。请腾出空间后继续。
+  ja イメージを保存するディスクがいっぱいです。空きを作ってから続けてください。
+Recovered
+  de Wiederhergestellt
+  es Recuperado
+  fr Récupéré
+  it Recuperati
+  pl Odzyskane
+  pt Recuperados
+  tr Kurtarılanlar
+  uk Відновлене
+  zh 已恢复
+  ja 復元したファイル
+The report was not written.
+  de Der Bericht wurde nicht geschrieben.
+  es No se ha escrito el informe.
+  fr Le rapport n’a pas été écrit.
+  it Il rapporto non è stato scritto.
+  pl Raport nie został zapisany.
+  pt O relatório não foi gravado.
+  tr Rapor yazılamadı.
+  uk Звіт не записано.
+  zh 报告未能写入。
+  ja レポートを書き込めませんでした。
+The copy differs from what was read: the disk it is written to is unreliable.
+  de Die Kopie weicht vom Gelesenen ab: Der Zieldatenträger ist unzuverlässig.
+  es La copia difiere de lo leído: el disco de destino no es fiable.
+  fr La copie diffère de ce qui a été lu : le disque de destination n’est pas fiable.
+  it La copia è diversa da ciò che è stato letto: il disco di destinazione è inaffidabile.
+  pl Kopia różni się od odczytanych danych: dysk docelowy jest zawodny.
+  pt A cópia difere do que foi lido: o disco de destino não é confiável.
+  tr Kopya, okunandan farklı: Yazılan disk güvenilir değil.
+  uk Копія відрізняється від прочитаного: диск, на який пишемо, ненадійний.
+  zh 副本与读取的内容不一致：目标磁盘不可靠。
+  ja コピーが読み取った内容と一致しません。書き込み先のディスクは信頼できません。
+Disk
+  de Datenträger
+  es Disco
+  fr Disque
+  it Disco
+  pl Dysk
+  pt Disco
+  tr Disk
+  uk Диск
+  zh 磁盘
+  ja ディスク
+Searched
+  de Gesucht am
+  es Buscado
+  fr Recherche du
+  it Ricerca del
+  pl Szukano
+  pt Busca em
+  tr Aranma zamanı
+  uk Шукали
+  zh 搜索时间
+  ja 検索日時
+File
+  de Datei
+  es Archivo
+  fr Fichier
+  it File
+  pl Plik
+  pt Arquivo
+  tr Dosya
+  uk Файл
+  zh 文件
+  ja ファイル
+Size
+  de Größe
+  es Tamaño
+  fr Taille
+  it Dimensione
+  pl Rozmiar
+  pt Tamanho
+  tr Boyut
+  uk Розмір
+  zh 大小
+  ja サイズ
+State
+  de Zustand
+  es Estado
+  fr État
+  it Stato
+  pl Stan
+  pt Estado
+  tr Durum
+  uk Стан
+  zh 状态
+  ja 状態
+Deleted
+  de Gelöscht
+  es Borrado
+  fr Supprimé
+  it Eliminato
+  pl Usunięto
+  pt Excluído
+  tr Silinme
+  uk Видалено
+  zh 删除时间
+  ja 削除日時
+Changed
+  de Geändert
+  es Modificado
+  fr Modifié
+  it Modificato
+  pl Zmieniono
+  pt Alterado
+  tr Değiştirilme
+  uk Змінено
+  zh 修改时间
+  ja 更新日時
+Found as
+  de Gefunden als
+  es Encontrado como
+  fr Trouvé comme
+  it Trovato come
+  pl Znaleziono jako
+  pt Encontrado como
+  tr Bulunma şekli
+  uk Знайдено як
+  zh 发现方式
+  ja 見つかった場所
+Found:
+  de Gefunden:
+  es Encontrado:
+  fr Trouvé :
+  it Trovati:
+  pl Znaleziono:
+  pt Encontrado:
+  tr Bulunan:
+  uk Знайдено:
+  zh 已找到：
+  ja 見つかったもの:
+survived:
+  de erhalten:
+  es se conserva:
+  fr conservé :
+  it conservato:
+  pl ocalało:
+  pt preservado:
+  tr kurtulan:
+  uk уціліло:
+  zh 保留：
+  ja 残っている割合:
+could not be read:
+  de nicht lesbar:
+  es no se ha podido leer:
+  fr illisible :
+  it non leggibile:
+  pl nie odczytano:
+  pt não foi possível ler:
+  tr okunamayan:
+  uk не прочиталося:
+  zh 无法读取：
+  ja 読み取れなかった量:
+only zeros inside
+  de enthält nur Nullen
+  es solo contiene ceros
+  fr ne contient que des zéros
+  it contiene solo zeri
+  pl w środku same zera
+  pt só há zeros dentro
+  tr içinde yalnızca sıfırlar var
+  uk усередині самі нулі
+  zh 内容全为零
+  ja 中身はすべてゼロ
+not recovered: nothing is left of it
+  de nicht wiederhergestellt: Es ist nichts davon übrig
+  es no recuperado: no queda nada de él
+  fr non récupéré : il n’en reste rien
+  it non recuperato: non ne è rimasto nulla
+  pl nie odzyskano: nic z niego nie zostało
+  pt não recuperado: não sobrou nada dele
+  tr kurtarılamadı: geriye bir şey kalmamış
+  uk не відновлено: від нього нічого не лишилося
+  zh 未恢复：已无任何内容
+  ja 復元なし: 何も残っていません
+not recovered.
+  de nicht wiederhergestellt.
+  es no recuperado.
+  fr non récupéré.
+  it non recuperato.
+  pl nie odzyskano.
+  pt não recuperado.
+  tr kurtarılamadı.
+  uk не відновлено.
+  zh 未恢复。
+  ja 復元できませんでした。
+Recovered:
+  de Wiederhergestellt:
+  es Recuperado:
+  fr Récupéré :
+  it Recuperati:
+  pl Odzyskano:
+  pt Recuperado:
+  tr Kurtarılan:
+  uk Відновлено:
+  zh 已恢复：
+  ja 復元済み:
+From
+  de Von
+  es De
+  fr Depuis
+  it Da
+  pl Skąd
+  pt De
+  tr Kaynak
+  uk Звідки
+  zh 来源
+  ja 復元元
+When
+  de Wann
+  es Cuándo
+  fr Quand
+  it Quando
+  pl Kiedy
+  pt Quando
+  tr Zaman
+  uk Коли
+  zh 时间
+  ja 日時
+Look at these yourself
+  de Bitte selbst ansehen
+  es Revise estos usted mismo
+  fr À vérifier vous-même
+  it Da controllare di persona
+  pl Sprawdź je samodzielnie
+  pt Confira estes você mesmo
+  tr Bunlara kendiniz bakın
+  uk Перевірте самі
+  zh 请自行检查这些文件
+  ja ご自身で確認してください
+Other files had taken a part of their place on the disk, or something could not be read.
+  de Andere Dateien haben einen Teil ihres Platzes auf dem Datenträger belegt, oder etwas war nicht lesbar.
+  es Otros archivos habían ocupado parte de su lugar en el disco, o algo no se ha podido leer.
+  fr D’autres fichiers avaient pris une partie de leur place sur le disque, ou quelque chose était illisible.
+  it Altri file avevano occupato parte del loro spazio sul disco, oppure qualcosa non era leggibile.
+  pl Część ich miejsca na dysku zajęły inne pliki albo czegoś nie udało się odczytać.
+  pt Outros arquivos ocuparam parte do lugar deles no disco, ou algo não pôde ser lido.
+  tr Diskteki yerlerinin bir kısmını başka dosyalar almış veya bir şey okunamamış.
+  uk Частину їхнього місця на диску встигли зайняти інші файли, або щось не прочиталося.
+  zh 它们在磁盘上的部分位置已被其他文件占用，或者有内容无法读取。
+  ja ディスク上の場所の一部がほかのファイルに使われていたか、読み取れない部分がありました。
+Where it was
+  de Früherer Ort
+  es Dónde estaba
+  fr Emplacement d’origine
+  it Dov’era
+  pl Gdzie był
+  pt Onde estava
+  tr Eski yeri
+  uk Де лежав
+  zh 原位置
+  ja 元の場所
+Saved as
+  de Gespeichert als
+  es Guardado como
+  fr Enregistré sous
+  it Salvato come
+  pl Zapisano jako
+  pt Salvo como
+  tr Kaydedilen ad
+  uk Записаний як
+  zh 保存为
+  ja 保存名
+What is wrong
+  de Was fehlt
+  es Qué falla
+  fr Problème
+  it Problema
+  pl Co jest nie tak
+  pt Problema
+  tr Sorun
+  uk Що не так
+  zh 问题
+  ja 問題
+Whole
+  de Unversehrt
+  es Intactos
+  fr Intacts
+  it Integri
+  pl Całe
+  pt Intactos
+  tr Sağlam olanlar
+  uk Цілі
+  zh 完好
+  ja 破損なし
+Every file was read again after writing and compared: they match to the byte.
+  de Jede Datei wurde nach dem Schreiben erneut gelesen und verglichen: Alles stimmt bis aufs Byte.
+  es Cada archivo se ha vuelto a leer y comparar tras escribirlo: coinciden byte a byte.
+  fr Chaque fichier a été relu et comparé après l’écriture : tout correspond à l’octet près.
+  it Dopo la scrittura ogni file è stato riletto e confrontato: coincidono byte per byte.
+  pl Po zapisie każdy plik odczytano ponownie i porównano: zgadzają się co do bajtu.
+  pt Depois de gravado, cada arquivo foi relido e comparado: são iguais byte a byte.
+  tr Yazıldıktan sonra her dosya yeniden okunup karşılaştırıldı: baytı baytına aynı.
+  uk Після запису кожен файл прочитано знову і звірено: збіглося до байта.
+  zh 写入后每个文件都重新读取并比对过：逐字节一致。
+  ja 書き込み後にすべてのファイルを読み直して比較し、1 バイトの違いもありませんでした。
+This is not a saved search of Xfeatures Disk Recovery.
+  de Das ist keine gespeicherte Suche von Xfeatures Disk Recovery.
+  es Esto no es una búsqueda guardada de Xfeatures Disk Recovery.
+  fr Ce n’est pas une recherche enregistrée de Xfeatures Disk Recovery.
+  it Questa non è una ricerca salvata di Xfeatures Disk Recovery.
+  pl To nie jest zapisane wyszukiwanie programu Xfeatures Disk Recovery.
+  pt Isto não é uma busca salva do Xfeatures Disk Recovery.
+  tr Bu, Xfeatures Disk Recovery’nin kaydedilmiş bir araması değil.
+  uk Це не збережений пошук Xfeatures Disk Recovery.
+  zh 这不是 Xfeatures Disk Recovery 保存的搜索。
+  ja Xfeatures Disk Recovery の保存済み検索ではありません。
+This search was saved by a newer version of the program.
+  de Diese Suche wurde mit einer neueren Version des Programms gespeichert.
+  es Esta búsqueda se guardó con una versión más nueva del programa.
+  fr Cette recherche a été enregistrée par une version plus récente du programme.
+  it Questa ricerca è stata salvata da una versione più recente del programma.
+  pl To wyszukiwanie zapisała nowsza wersja programu.
+  pt Esta busca foi salva por uma versão mais nova do programa.
+  tr Bu arama, programın daha yeni bir sürümüyle kaydedilmiş.
+  uk Цей пошук збережено новішою версією програми.
+  zh 此搜索由更新版本的程序保存。
+  ja この検索は、より新しいバージョンのプログラムで保存されています。
+{} is not the disk of this search: the size differs.
+  de {} ist nicht der Datenträger dieser Suche: Die Größe stimmt nicht überein.
+  es {} no es el disco de esta búsqueda: el tamaño no coincide.
+  fr {} n’est pas le disque de cette recherche : la taille diffère.
+  it {} non è il disco di questa ricerca: la dimensione è diversa.
+  pl {} to nie dysk z tego wyszukiwania: rozmiar się nie zgadza.
+  pt {} não é o disco desta busca: o tamanho é diferente.
+  tr {} bu aramanın diski değil: boyutu farklı.
+  uk {}: шукали не на цьому диску, розмір не збігається.
+  zh {} 不是此搜索对应的磁盘：大小不同。
+  ja {} はこの検索のディスクではありません。サイズが違います。
+{} is not the disk of this search: other volumes are on it now.
+  de {} ist nicht der Datenträger dieser Suche: Darauf sind jetzt andere Volumes.
+  es {} no es el disco de esta búsqueda: ahora tiene otros volúmenes.
+  fr {} n’est pas le disque de cette recherche : il contient maintenant d’autres volumes.
+  it {} non è il disco di questa ricerca: ora contiene altri volumi.
+  pl {} to nie dysk z tego wyszukiwania: są na nim teraz inne woluminy.
+  pt {} não é o disco desta busca: agora há outros volumes nele.
+  tr {} bu aramanın diski değil: üzerinde artık başka birimler var.
+  uk {}: шукали не на цьому диску, томи на ньому інші.
+  zh {} 不是此搜索对应的磁盘：上面现在是其他卷。
+  ja {} はこの検索のディスクではありません。別のボリュームが入っています。
+The system does not tell the size of {}. Is there a disk in the drive?
+  de Das System nennt die Größe von {} nicht. Liegt ein Medium im Laufwerk?
+  es El sistema no indica el tamaño de {}. ¿Hay un disco en la unidad?
+  fr Le système n’indique pas la taille de {}. Y a-t-il un disque dans le lecteur ?
+  it Il sistema non indica la dimensione di {}. C’è un disco nell’unità?
+  pl System nie podaje rozmiaru {}. Czy w napędzie jest dysk?
+  pt O sistema não informa o tamanho de {}. Há um disco na unidade?
+  tr Sistem {} boyutunu bildirmiyor. Sürücüde disk var mı?
+  uk Система не повідомляє розмір {}. Чи вставлено диск у привід?
+  zh 系统未报告 {} 的大小。驱动器中有磁盘吗？
+  ja {} のサイズをシステムから取得できません。ドライブにディスクは入っていますか？
+Btrfs: this file system spans several devices; data striped across them cannot be read from one
+  de Btrfs: Dieses Dateisystem erstreckt sich über mehrere Geräte; darauf verteilte Daten sind von einem allein nicht lesbar
+  es Btrfs: este sistema de archivos ocupa varios dispositivos; los datos repartidos entre ellos no se pueden leer desde uno solo
+  fr Btrfs : ce système de fichiers s’étend sur plusieurs périphériques ; les données réparties ne se lisent pas depuis un seul
+  it Btrfs: questo file system si estende su più dispositivi; i dati distribuiti non si leggono da uno solo
+  pl Btrfs: ten system plików obejmuje kilka urządzeń; danych rozłożonych między nie nie da się odczytać z jednego
+  pt Btrfs: este sistema de arquivos ocupa vários dispositivos; dados distribuídos entre eles não podem ser lidos de um só
+  tr Btrfs: Bu dosya sistemi birkaç aygıta yayılıyor; aralarında bölünmüş veriler tek bir aygıttan okunamaz
+  uk Btrfs: файлова система займає кілька пристроїв; дані, розкладені по них смугами, з одного не прочитати
+  zh Btrfs：此文件系统跨多个设备；条带化分布的数据无法从单个设备读取
+  ja Btrfs: このファイルシステムは複数のデバイスにまたがっています。分散されたデータは 1 台からは読み取れません
+{}: names of deleted files cannot be read here. A deeper search finds files by their content.
+  de {}: Namen gelöschter Dateien sind hier nicht lesbar. Eine Tiefensuche findet Dateien anhand ihres Inhalts.
+  es {}: aquí no se pueden leer los nombres de los archivos borrados. Una búsqueda profunda los encuentra por su contenido.
+  fr {} : les noms des fichiers supprimés ne peuvent pas être lus ici. Une recherche approfondie les trouve par leur contenu.
+  it {}: qui non si possono leggere i nomi dei file eliminati. Una ricerca approfondita li trova dal contenuto.
+  pl {}: nazw usuniętych plików nie da się stąd odczytać. Głębokie wyszukiwanie znajdzie pliki po zawartości.
+  pt {}: aqui não é possível ler os nomes dos arquivos excluídos. Uma busca profunda os encontra pelo conteúdo.
+  tr {}: Silinen dosyaların adları buradan okunamıyor. Derin arama dosyaları içeriklerinden bulur.
+  uk {}: імен видалених файлів звідси не прочитати. Глибокий пошук знайде файли за вмістом.
+  zh {}：无法在此读取已删除文件的名称。深度搜索可按内容找到文件。
+  ja {}: 削除されたファイルの名前はここから読み取れません。詳細検索なら内容からファイルを見つけます。
+ext: no readable journal, only names of deleted files can be found
+  de ext: kein lesbares Journal, es sind nur Namen gelöschter Dateien auffindbar
+  es ext: no hay un diario legible, solo se pueden encontrar nombres de archivos borrados
+  fr ext : pas de journal lisible, seuls les noms des fichiers supprimés peuvent être trouvés
+  it ext: nessun journal leggibile, si possono trovare solo i nomi dei file eliminati
+  pl ext: brak czytelnego dziennika, można znaleźć tylko nazwy usuniętych plików
+  pt ext: sem journal legível, só é possível encontrar nomes de arquivos excluídos
+  tr ext: okunabilir günlük yok, silinen dosyaların yalnızca adları bulunabilir
+  uk ext: журнал не читається, можна знайти лише імена видалених файлів
+  zh ext：没有可读的日志，只能找到已删除文件的名称
+  ja ext: 読み取れるジャーナルがないため、削除されたファイルの名前しか見つかりません
+NTFS: the cluster bitmap is unreadable, overwritten files cannot be told apart
+  de NTFS: Die Clusterbelegung ist nicht lesbar, überschriebene Dateien sind nicht zu unterscheiden
+  es NTFS: el mapa de clústeres es ilegible, no se pueden distinguir los archivos sobrescritos
+  fr NTFS : la carte des clusters est illisible, impossible de distinguer les fichiers écrasés
+  it NTFS: la mappa dei cluster non è leggibile, i file sovrascritti non si distinguono
+  pl NTFS: mapa klastrów jest nieczytelna, nie da się odróżnić nadpisanych plików
+  pt NTFS: o mapa de clusters está ilegível, não dá para distinguir os arquivos sobrescritos
+  tr NTFS: Küme haritası okunamıyor, üzerine yazılmış dosyalar ayırt edilemiyor
+  uk NTFS: карта кластерів не читається, перезаписані файли не відрізнити
+  zh NTFS：簇位图无法读取，无法分辨被覆盖的文件
+  ja NTFS: クラスターのビットマップが読み取れず、上書きされたファイルを見分けられません
+The search is still running.
+  de Die Suche läuft noch.
+  es La búsqueda sigue en marcha.
+  fr La recherche est encore en cours.
+  it La ricerca è ancora in corso.
+  pl Wyszukiwanie jeszcze trwa.
+  pt A busca ainda está em andamento.
+  tr Arama hâlâ sürüyor.
+  uk Пошук іще триває.
+  zh 搜索仍在进行。
+  ja まだ検索中です。
+{} is another disk now: the size differs.
+  de {} ist jetzt ein anderer Datenträger: Die Größe stimmt nicht überein.
+  es {} es ahora otro disco: el tamaño no coincide.
+  fr {} est maintenant un autre disque : la taille diffère.
+  it {} ora è un altro disco: la dimensione è diversa.
+  pl {} to teraz inny dysk: rozmiar się nie zgadza.
+  pt {} agora é outro disco: o tamanho é diferente.
+  tr {} artık başka bir disk: boyutu farklı.
+  uk {}: тепер це інший диск, розмір не збігається.
+  zh {} 现在是另一个磁盘：大小不同。
+  ja {} は別のディスクになっています。サイズが違います。
+The search has stopped.
+  de Die Suche wurde abgebrochen.
+  es La búsqueda se ha interrumpido.
+  fr La recherche s’est interrompue.
+  it La ricerca si è interrotta.
+  pl Wyszukiwanie zostało przerwane.
+  pt A busca foi interrompida.
+  tr Arama kesildi.
+  uk Пошук перервався.
+  zh 搜索已中断。
+  ja 検索が中断されました。
+There is nothing to read: the size is zero.
+  de Es gibt nichts zu lesen: Die Größe ist null.
+  es No hay nada que leer: el tamaño es cero.
+  fr Il n’y a rien à lire : la taille est nulle.
+  it Non c’è nulla da leggere: la dimensione è zero.
+  pl Nie ma czego czytać: rozmiar wynosi zero.
+  pt Não há nada para ler: o tamanho é zero.
+  tr Okunacak bir şey yok: boyut sıfır.
+  uk Читати нічого: розмір нульовий.
+  zh 没有可读取的内容：大小为零。
+  ja サイズが 0 のため、読み取るものがありません。
+The first sectors are unreadable
+  de Die ersten Sektoren sind nicht lesbar
+  es Los primeros sectores son ilegibles
+  fr Les premiers secteurs sont illisibles
+  it I primi settori non sono leggibili
+  pl Pierwsze sektory są nieczytelne
+  pt Os primeiros setores estão ilegíveis
+  tr İlk sektörler okunamıyor
+  uk Перші сектори не читаються
+  zh 起始扇区无法读取
+  ja 先頭のセクターが読み取れません
+No partition table and no known file system
+  de Keine Partitionstabelle und kein bekanntes Dateisystem
+  es No hay tabla de particiones ni sistema de archivos conocido
+  fr Ni table de partitions ni système de fichiers connu
+  it Nessuna tabella delle partizioni e nessun file system noto
+  pl Brak tablicy partycji i znanego systemu plików
+  pt Sem tabela de partições nem sistema de arquivos conhecido
+  tr Bölüm tablosu da tanıdık bir dosya sistemi de yok
+  uk Немає ні таблиці розділів, ні знайомої файлової системи
+  zh 没有分区表，也没有已知的文件系统
+  ja パーティションテーブルも既知のファイルシステムもありません
+The main partition table is damaged; its backup copy is used
+  de Die Hauptpartitionstabelle ist beschädigt; ihre Sicherungskopie wird verwendet
+  es La tabla de particiones principal está dañada; se usa su copia
+  fr La table de partitions principale est endommagée ; sa copie est utilisée
+  it La tabella principale delle partizioni è danneggiata; si usa la copia di riserva
+  pl Główna tablica partycji jest uszkodzona; użyto jej kopii
+  pt A tabela de partições principal está danificada; a cópia dela é usada
+  tr Ana bölüm tablosu hasarlı; yedek kopyası kullanılıyor
+  uk Основну таблицю розділів пошкоджено, взято її копію
+  zh 主分区表已损坏；使用其备份
+  ja メインのパーティションテーブルが壊れているため、控えを使います
+{}: starts at {}, size {}
+  de {}: beginnt bei {}, Größe {}
+  es {}: empieza en {}, tamaño {}
+  fr {} : début à {}, taille {}
+  it {}: inizia a {}, dimensione {}
+  pl {}: początek {}, rozmiar {}
+  pt {}: começa em {}, tamanho {}
+  tr {}: başlangıç {}, boyut {}
+  uk {}: початок {}, розмір {}
+  zh {}：起始于 {}，大小 {}
+  ja {}: 開始位置 {}、サイズ {}
+{}: the volume is encrypted. Unlock it and search on the unlocked volume (its drive letter or /dev/mapper device), not on the disk.
+  de {}: Das Volume ist verschlüsselt. Entsperren Sie es und suchen Sie auf dem entsperrten Volume (Laufwerksbuchstabe oder Gerät in /dev/mapper), nicht auf dem Datenträger.
+  es {}: el volumen está cifrado. Desbloquéelo y busque en el volumen desbloqueado (su letra o el dispositivo de /dev/mapper), no en el disco.
+  fr {} : le volume est chiffré. Déverrouillez-le et cherchez sur le volume déverrouillé (sa lettre ou le périphérique /dev/mapper), pas sur le disque.
+  it {}: il volume è cifrato. Sbloccalo e cerca sul volume sbloccato (la sua lettera o il dispositivo /dev/mapper), non sul disco.
+  pl {}: wolumin jest zaszyfrowany. Odblokuj go i szukaj na odblokowanym woluminie (litera dysku lub urządzenie /dev/mapper), a nie na dysku.
+  pt {}: o volume está criptografado. Desbloqueie-o e busque no volume desbloqueado (a letra dele ou o dispositivo /dev/mapper), não no disco.
+  tr {}: Birim şifreli. Kilidini açın ve diskte değil, kilidi açılmış birimde (sürücü harfi veya /dev/mapper aygıtı) arayın.
+  uk {}: том зашифровано. Відкрийте його і шукайте на відкритому томі (літера диска або пристрій /dev/mapper), а не на самому диску.
+  zh {}：该卷已加密。请先解锁，然后在解锁后的卷（盘符或 /dev/mapper 设备）上搜索，而不是在磁盘上。
+  ja {}: ボリュームが暗号化されています。ロックを解除し、ディスクではなく解除後のボリューム（ドライブ文字または /dev/mapper のデバイス）で検索してください。
+Before formatting this volume was {}
+  de Vor dem Formatieren war dieses Volume {}
+  es Antes de formatear, este volumen era {}
+  fr Avant le formatage, ce volume était en {}
+  it Prima della formattazione questo volume era {}
+  pl Przed formatowaniem był to wolumin {}
+  pt Antes da formatação, este volume era {}
+  tr Biçimlendirmeden önce bu birim {} idi
+  uk До форматування тут була {}
+  zh 格式化之前此卷为 {}
+  ja フォーマット前、このボリュームは {} でした
+Almost all free space reads as zeros: it was never used, or TRIM has already erased what was deleted
+  de Fast der gesamte freie Platz besteht aus Nullen: Er wurde nie benutzt, oder TRIM hat das Gelöschte schon entfernt
+  es Casi todo el espacio libre son ceros: nunca se usó o TRIM ya ha borrado lo eliminado
+  fr Presque tout l’espace libre est rempli de zéros : jamais utilisé, ou TRIM a déjà effacé ce qui était supprimé
+  it Quasi tutto lo spazio libero contiene zeri: non è mai stato usato o TRIM ha già cancellato ciò che era eliminato
+  pl Prawie całe wolne miejsce to zera: nigdy nie było używane albo TRIM już skasował to, co usunięto
+  pt Quase todo o espaço livre está em zeros: nunca foi usado ou o TRIM já apagou o que foi excluído
+  tr Boş alanın neredeyse tamamı sıfır: Hiç kullanılmamış veya TRIM silinenleri çoktan temizlemiş
+  uk Майже все вільне місце читається як нулі: ним не користувалися або TRIM уже стер видалене
+  zh 几乎所有空闲空间都是零：要么从未使用过，要么 TRIM 已清除了被删除的内容
+  ja 空き領域のほとんどがゼロです。未使用だったか、TRIM が削除済みデータを消去しています
+Done, files that can be recovered: {}
+  de Fertig, wiederherstellbare Dateien: {}
+  es Listo, archivos que se pueden recuperar: {}
+  fr Terminé, fichiers récupérables : {}
+  it Fatto, file recuperabili: {}
+  pl Gotowe, pliki do odzyskania: {}
+  pt Pronto, arquivos que podem ser recuperados: {}
+  tr Bitti, kurtarılabilecek dosyalar: {}
+  uk Готово, можна відновити файлів: {}
+  zh 完成，可恢复的文件：{}
+  ja 完了。復元できるファイル: {}
+{} is a folder. A disk, a partition or a disk image is needed.
+  de {} ist ein Ordner. Gebraucht wird ein Datenträger, eine Partition oder ein Abbild.
+  es {} es una carpeta. Hace falta un disco, una partición o una imagen de disco.
+  fr {} est un dossier. Il faut un disque, une partition ou une image de disque.
+  it {} è una cartella. Serve un disco, una partizione o un’immagine disco.
+  pl {} to folder. Potrzebny jest dysk, partycja albo obraz dysku.
+  pt {} é uma pasta. É preciso um disco, uma partição ou uma imagem de disco.
+  tr {} bir klasör. Bir disk, bölüm veya disk görüntüsü gerekiyor.
+  uk {}: це папка, а потрібен диск, розділ або образ диска.
+  zh {} 是文件夹。需要磁盘、分区或磁盘映像。
+  ja {} はフォルダーです。ディスク、パーティション、またはディスクイメージが必要です。
+{} only describes a VMDK disk. Open the file with the data beside it: …-flat.vmdk or …-s001.vmdk.
+  de {} beschreibt nur eine VMDK-Festplatte. Öffnen Sie die Datei mit den Daten daneben: …-flat.vmdk oder …-s001.vmdk.
+  es {} solo describe un disco VMDK. Abra el archivo con los datos que está al lado: …-flat.vmdk o …-s001.vmdk.
+  fr {} ne fait que décrire un disque VMDK. Ouvrez le fichier de données à côté : …-flat.vmdk ou …-s001.vmdk.
+  it {} descrive soltanto un disco VMDK. Apri il file con i dati accanto: …-flat.vmdk o …-s001.vmdk.
+  pl {} tylko opisuje dysk VMDK. Otwórz plik z danymi obok: …-flat.vmdk albo …-s001.vmdk.
+  pt {} só descreve um disco VMDK. Abra o arquivo com os dados ao lado: …-flat.vmdk ou …-s001.vmdk.
+  tr {} yalnızca bir VMDK diskini tanımlar. Yanındaki veri dosyasını açın: …-flat.vmdk veya …-s001.vmdk.
+  uk {} лише описує диск VMDK. Відкрийте файл із даними поруч: …-flat.vmdk або …-s001.vmdk.
+  zh {} 只是 VMDK 磁盘的描述文件。请打开旁边的数据文件：…-flat.vmdk 或 …-s001.vmdk。
+  ja {} は VMDK ディスクの説明だけのファイルです。隣にあるデータファイル（…-flat.vmdk または …-s001.vmdk）を開いてください。
+EnCase images (E01) are not supported yet. Convert it into a raw image with ewfexport.
+  de EnCase-Abbilder (E01) werden noch nicht unterstützt. Wandeln Sie es mit ewfexport in ein Rohabbild um.
+  es Las imágenes EnCase (E01) aún no se admiten. Conviértala en una imagen sin formato con ewfexport.
+  fr Les images EnCase (E01) ne sont pas encore prises en charge. Convertissez-la en image brute avec ewfexport.
+  it Le immagini EnCase (E01) non sono ancora supportate. Convertila in un’immagine grezza con ewfexport.
+  pl Obrazy EnCase (E01) nie są jeszcze obsługiwane. Przekształć go w surowy obraz programem ewfexport.
+  pt Imagens EnCase (E01) ainda não são aceitas. Converta em imagem bruta com o ewfexport.
+  tr EnCase görüntüleri (E01) henüz desteklenmiyor. ewfexport ile ham görüntüye dönüştürün.
+  uk Образи EnCase (E01) поки не підтримуються. Перетворіть його на звичайний образ програмою ewfexport.
+  zh 暂不支持 EnCase 映像（E01）。请用 ewfexport 转换为原始映像。
+  ja EnCase イメージ（E01）にはまだ対応していません。ewfexport で生イメージに変換してください。
+This QCOW2 image leans on another file. Merge them first: qemu-img convert.
+  de Dieses QCOW2-Abbild stützt sich auf eine andere Datei. Führen Sie beide zuerst zusammen: qemu-img convert.
+  es Esta imagen QCOW2 depende de otro archivo. Únalos primero: qemu-img convert.
+  fr Cette image QCOW2 dépend d’un autre fichier. Fusionnez-les d’abord : qemu-img convert.
+  it Questa immagine QCOW2 dipende da un altro file. Prima uniscili: qemu-img convert.
+  pl Ten obraz QCOW2 opiera się na innym pliku. Najpierw je połącz: qemu-img convert.
+  pt Esta imagem QCOW2 depende de outro arquivo. Junte-os primeiro: qemu-img convert.
+  tr Bu QCOW2 görüntüsü başka bir dosyaya dayanıyor. Önce birleştirin: qemu-img convert.
+  uk Цей образ QCOW2 спирається на інший файл. Спочатку об’єднайте їх: qemu-img convert.
+  zh 此 QCOW2 映像依赖另一个文件。请先合并：qemu-img convert。
+  ja この QCOW2 イメージは別のファイルに依存しています。先に統合してください: qemu-img convert。
+This QCOW2 image is encrypted.
+  de Dieses QCOW2-Abbild ist verschlüsselt.
+  es Esta imagen QCOW2 está cifrada.
+  fr Cette image QCOW2 est chiffrée.
+  it Questa immagine QCOW2 è cifrata.
+  pl Ten obraz QCOW2 jest zaszyfrowany.
+  pt Esta imagem QCOW2 está criptografada.
+  tr Bu QCOW2 görüntüsü şifreli.
+  uk Цей образ QCOW2 зашифровано.
+  zh 此 QCOW2 映像已加密。
+  ja この QCOW2 イメージは暗号化されています。
+QCOW2 images with a separate data file or extended L2 entries are not supported.
+  de QCOW2-Abbilder mit eigener Datendatei oder erweiterten L2-Einträgen werden nicht unterstützt.
+  es No se admiten imágenes QCOW2 con archivo de datos aparte o entradas L2 ampliadas.
+  fr Les images QCOW2 avec fichier de données séparé ou entrées L2 étendues ne sont pas prises en charge.
+  it Le immagini QCOW2 con file di dati separato o voci L2 estese non sono supportate.
+  pl Obrazy QCOW2 z osobnym plikiem danych lub rozszerzonymi wpisami L2 nie są obsługiwane.
+  pt Imagens QCOW2 com arquivo de dados separado ou entradas L2 estendidas não são aceitas.
+  tr Ayrı veri dosyası veya genişletilmiş L2 girdileri olan QCOW2 görüntüleri desteklenmiyor.
+  uk Образи QCOW2 з окремим файлом даних або розширеними записами L2 не підтримуються.
+  zh 不支持带有独立数据文件或扩展 L2 条目的 QCOW2 映像。
+  ja データファイルが別、または拡張 L2 エントリを使う QCOW2 イメージには対応していません。
+This VHD holds only changes to another disk. Merge it with that disk first.
+  de Diese VHD enthält nur Änderungen an einer anderen Festplatte. Führen Sie sie zuerst mit dieser zusammen.
+  es Este VHD solo contiene cambios respecto a otro disco. Únalo primero con ese disco.
+  fr Ce VHD ne contient que les changements d’un autre disque. Fusionnez-le d’abord avec lui.
+  it Questo VHD contiene solo le modifiche a un altro disco. Prima uniscilo a quel disco.
+  pl Ten VHD zawiera tylko zmiany względem innego dysku. Najpierw połącz go z tamtym dyskiem.
+  pt Este VHD só contém mudanças em relação a outro disco. Junte-o primeiro com aquele disco.
+  tr Bu VHD yalnızca başka bir diske ait değişiklikleri içeriyor. Önce o diskle birleştirin.
+  uk Цей VHD містить лише зміни до іншого диска. Спочатку об’єднайте його з тим диском.
+  zh 此 VHD 只包含对另一个磁盘的更改。请先与该磁盘合并。
+  ja この VHD には別のディスクとの差分しか入っていません。先にそのディスクと統合してください。
+A VHD of type {} is not supported.
+  de VHD vom Typ {} wird nicht unterstützt.
+  es No se admite un VHD de tipo {}.
+  fr Le VHD de type {} n’est pas pris en charge.
+  it Il VHD di tipo {} non è supportato.
+  pl VHD typu {} nie jest obsługiwany.
+  pt VHD do tipo {} não é aceito.
+  tr {} türündeki VHD desteklenmiyor.
+  uk VHD типу {} не підтримується.
+  zh 不支持类型为 {} 的 VHD。
+  ja タイプ {} の VHD には対応していません。
+This VHDX holds only changes to another disk. Merge it with that disk first.
+  de Diese VHDX enthält nur Änderungen an einer anderen Festplatte. Führen Sie sie zuerst mit dieser zusammen.
+  es Este VHDX solo contiene cambios respecto a otro disco. Únalo primero con ese disco.
+  fr Ce VHDX ne contient que les changements d’un autre disque. Fusionnez-le d’abord avec lui.
+  it Questo VHDX contiene solo le modifiche a un altro disco. Prima uniscilo a quel disco.
+  pl Ten VHDX zawiera tylko zmiany względem innego dysku. Najpierw połącz go z tamtym dyskiem.
+  pt Este VHDX só contém mudanças em relação a outro disco. Junte-o primeiro com aquele disco.
+  tr Bu VHDX yalnızca başka bir diske ait değişiklikleri içeriyor. Önce o diskle birleştirin.
+  uk Цей VHDX містить лише зміни до іншого диска. Спочатку об’єднайте його з тим диском.
+  zh 此 VHDX 只包含对另一个磁盘的更改。请先与该磁盘合并。
+  ja この VHDX には別のディスクとの差分しか入っていません。先にそのディスクと統合してください。
+A full path is needed.
+  de Es wird ein vollständiger Pfad gebraucht.
+  es Hace falta la ruta completa.
+  fr Il faut un chemin complet.
+  it Serve un percorso completo.
+  pl Potrzebna jest pełna ścieżka.
+  pt É preciso o caminho completo.
+  tr Tam yol gerekiyor.
+  uk Потрібен повний шлях.
+  zh 需要完整路径。
+  ja 完全なパスが必要です。
+No files are chosen.
+  de Es sind keine Dateien ausgewählt.
+  es No hay archivos elegidos.
+  fr Aucun fichier n’est choisi.
+  it Nessun file scelto.
+  pl Nie wybrano plików.
+  pt Nenhum arquivo foi escolhido.
+  tr Dosya seçilmedi.
+  uk Файли не вибрано.
+  zh 未选择文件。
+  ja ファイルが選ばれていません。
+There is no such format.
+  de Dieses Format gibt es nicht.
+  es No existe ese formato.
+  fr Ce format n’existe pas.
+  it Questo formato non esiste.
+  pl Nie ma takiego formatu.
+  pt Esse formato não existe.
+  tr Böyle bir biçim yok.
+  uk Такого формату немає.
+  zh 没有这种格式。
+  ja その形式はありません。
+There is nothing to compare with.
+  de Es gibt nichts zum Vergleichen.
+  es No hay con qué comparar.
+  fr Il n’y a rien à comparer.
+  it Non c’è nulla con cui confrontare.
+  pl Nie ma z czym porównać.
+  pt Não há com o que comparar.
+  tr Karşılaştırılacak bir şey yok.
+  uk Немає з чим порівнювати.
+  zh 没有可比较的对象。
+  ja 比べる相手がありません。
+There is nothing to look for.
+  de Es gibt nichts zu suchen.
+  es No hay nada que buscar.
+  fr Il n’y a rien à chercher.
+  it Non c’è nulla da cercare.
+  pl Nie ma czego szukać.
+  pt Não há o que buscar.
+  tr Aranacak bir şey yok.
+  uk Шукати нічого.
+  zh 没有要查找的内容。
+  ja 探すものがありません。
+A search or a recovery is still running.
+  de Eine Suche oder Wiederherstellung läuft noch.
+  es Aún hay una búsqueda o recuperación en marcha.
+  fr Une recherche ou une récupération est encore en cours.
+  it Una ricerca o un recupero è ancora in corso.
+  pl Trwa jeszcze wyszukiwanie lub odzyskiwanie.
+  pt Ainda há uma busca ou recuperação em andamento.
+  tr Bir arama veya kurtarma hâlâ sürüyor.
+  uk Ще триває пошук або запис.
+  zh 搜索或恢复仍在进行。
+  ja まだ検索または復元の途中です。
+Files of this type are not shown here.
+  de Dateien dieses Typs werden hier nicht angezeigt.
+  es Los archivos de este tipo no se muestran aquí.
+  fr Les fichiers de ce type ne s’affichent pas ici.
+  it I file di questo tipo non vengono mostrati qui.
+  pl Plików tego typu nie da się tu pokazać.
+  pt Arquivos desse tipo não são mostrados aqui.
+  tr Bu tür dosyalar burada gösterilmiyor.
+  uk Такі файли тут не показати.
+  zh 此处不显示这类文件。
+  ja この種類のファイルはここでは表示できません。
+The picture is too large to be shown.
+  de Das Bild ist zu groß zum Anzeigen.
+  es La imagen es demasiado grande para mostrarla.
+  fr L’image est trop grande pour être affichée.
+  it L’immagine è troppo grande per essere mostrata.
+  pl Obraz jest za duży, aby go pokazać.
+  pt A imagem é grande demais para ser mostrada.
+  tr Resim gösterilemeyecek kadar büyük.
+  uk Знімок завеликий, щоб його показати.
+  zh 图片太大，无法显示。
+  ja 画像が大きすぎて表示できません。
+There is no small picture of it.
+  de Es gibt keine Vorschau davon.
+  es No hay miniatura.
+  fr Il n’y a pas de miniature.
+  it Non c’è un’anteprima.
+  pl Nie ma miniatury.
+  pt Não há miniatura.
+  tr Küçük resmi yok.
+  uk Зменшеного знімка немає.
+  zh 没有缩略图。
+  ja 縮小画像がありません。
+{} could not be read. Make an image of this disk before anything else
+  de {} nicht lesbar. Legen Sie zuallererst ein Abbild dieses Datenträgers an
+  es No se han podido leer {}. Antes que nada, haga una imagen de este disco
+  fr {} illisibles. Avant toute chose, faites une image de ce disque
+  it Non letti: {}. Prima di tutto crea un’immagine di questo disco
+  pl Nie odczytano: {}. Przede wszystkim zrób obraz tego dysku
+  pt Não foi possível ler {}. Antes de tudo, faça uma imagem deste disco
+  tr {} okunamadı. Her şeyden önce bu diskin görüntüsünü alın
+  uk Не прочитано: {}. Насамперед зніміть образ цього диска
+  zh {} 无法读取。请首先为此磁盘制作映像
+  ja {} を読み取れませんでした。まずこのディスクのイメージを作成してください
+Searching the free space by content: {}
+  de Suche nach Inhalt im freien Platz: {}
+  es Búsqueda por contenido en el espacio libre: {}
+  fr Recherche par contenu dans l’espace libre : {}
+  it Ricerca per contenuto nello spazio libero: {}
+  pl Wyszukiwanie po zawartości w wolnym miejscu: {}
+  pt Busca por conteúdo no espaço livre: {}
+  tr Boş alanda içeriğe göre arama: {}
+  uk Пошук за вмістом у вільному місці: {}
+  zh 正在按内容搜索空闲空间：{}
+  ja 空き領域を内容から検索中: {}
+At {}: {}
+  de Bei {}: {}
+  es En {}: {}
+  fr À {} : {}
+  it A {}: {}
+  pl Pozycja {}: {}
+  pt Em {}: {}
+  tr Konum {}: {}
+  uk Зміщення {}: {}
+  zh 位置 {}：{}
+  ja 位置 {}: {}
+Stopped. Sorting out what has been found
+  de Angehalten. Das bisher Gefundene wird geordnet
+  es Detenido. Se ordena lo encontrado
+  fr Arrêté. Tri de ce qui a été trouvé
+  it Interrotto. Si ordina ciò che è stato trovato
+  pl Zatrzymano. Porządkowanie znalezionych plików
+  pt Interrompido. Organizando o que foi encontrado
+  tr Durduruldu. Bulunanlar düzenleniyor
+  uk Зупинено. Упорядковую те, що вже знайдено
+  zh 已停止。正在整理已找到的内容
+  ja 停止しました。見つかったものを整理しています
+Lost volume: {} at {}, size {}
+  de Verlorenes Volume: {} bei {}, Größe {}
+  es Volumen perdido: {} en {}, tamaño {}
+  fr Volume perdu : {} à {}, taille {}
+  it Volume perso: {} a {}, dimensione {}
+  pl Utracony wolumin: {}, początek {}, rozmiar {}
+  pt Volume perdido: {} em {}, tamanho {}
+  tr Kayıp birim: {}, başlangıç {}, boyut {}
+  uk Втрачений том: {}, початок {}, розмір {}
+  zh 丢失的卷：{}，起始于 {}，大小 {}
+  ja 失われたボリューム: {}、開始位置 {}、サイズ {}
+Records of an earlier NTFS: {}
+  de Einträge eines früheren NTFS: {}
+  es Registros de un NTFS anterior: {}
+  fr Enregistrements d’un ancien NTFS : {}
+  it Record di un NTFS precedente: {}
+  pl Wpisy wcześniejszego NTFS: {}
+  pt Registros de um NTFS anterior: {}
+  tr Önceki bir NTFS’in kayıtları: {}
+  uk Записів попередньої NTFS: {}
+  zh 早期 NTFS 的记录：{}
+  ja 以前の NTFS のレコード: {}
+NTFS records without a known volume: {}
+  de NTFS-Einträge ohne bekanntes Volume: {}
+  es Registros NTFS sin volumen conocido: {}
+  fr Enregistrements NTFS sans volume connu : {}
+  it Record NTFS senza volume noto: {}
+  pl Wpisy NTFS bez znanego woluminu: {}
+  pt Registros NTFS sem volume conhecido: {}
+  tr Birimi bilinmeyen NTFS kayıtları: {}
+  uk Записи NTFS, том яких визначити не вдалося: {}
+  zh 无法确定所属卷的 NTFS 记录：{}
+  ja ボリュームが特定できない NTFS レコード: {}

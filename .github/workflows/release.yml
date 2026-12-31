@@ -1,0 +1,80 @@
+name: release
+
+# A tag like v0.1.0 builds both programs and puts them into a draft release.
+# A person checks and publishes it.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  # The tests are not run again: this very commit must have passed them.
+  ready:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+      - name: The tag names the version of the program
+        run: grep -qx "version = \"${GITHUB_REF_NAME#v}\"" Cargo.toml
+      - name: The checks of this commit are green
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow ci.yml --commit "$GITHUB_SHA" --status success --json databaseId --jq length)
+          test "$n" -gt 0 || { echo "::error::No green run of ci for $GITHUB_SHA. Start it by hand, then run this again."; exit 1; }
+
+  # Without a cache: what people download is built from the sources alone.
+  build:
+    needs: ready
+    strategy:
+      matrix:
+        include:
+          - { os: windows-latest, target: x86_64-pc-windows-msvc, file: xfdr.exe }
+          - { os: ubuntu-latest, target: x86_64-unknown-linux-musl, file: xfdr }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@v1
+        with:
+          toolchain: 1.101.0
+          targets: ${{ matrix.target }}
+      - run: cargo build --locked --release -p xfdr --target ${{ matrix.target }}
+      - run: |
+          mkdir out && cp "target/${{ matrix.target }}/release/${{ matrix.file }}" out/
+          "out/${{ matrix.file }}" --version
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.file }}
+          path: out/*
+
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: out
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cp LICENSE-MIT LICENSE-APACHE TRADEMARKS.md THIRD-PARTY.txt out/
+          (cd out && sha256sum xfdr xfdr.exe > SHA256SUMS)
+          sed "s#REPO#$GITHUB_REPOSITORY#g; s#/TAG/#/$TAG/#g" .github/RELEASE.md > notes.md
+          awk -v h="## ${TAG#v}" '$0 == h { on = 1; next } /^## / { on = 0 } on' CHANGELOG.md >> notes.md
+          gh release create "$TAG" out/* --draft --verify-tag --title "Xfeatures Disk Recovery ${TAG#v}" --notes-file notes.md

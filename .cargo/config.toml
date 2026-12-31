@@ -1,0 +1,14 @@
+# One self-contained file per platform, no runtime libraries to install:
+# a rescue tool is often started from a USB stick on a machine in trouble.
+# The CPU baseline is left alone so that it also runs on old computers.
+
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.x86_64-unknown-linux-musl]
+linker = "rust-lld"
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.aarch64-unknown-linux-musl]
+linker = "rust-lld"
+rustflags = ["-C", "target-feature=+crt-static"]

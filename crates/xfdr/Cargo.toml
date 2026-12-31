@@ -1,0 +1,57 @@
+[package]
+name = "xfdr"
+description = "Xfeatures Disk Recovery: finds deleted files on Windows and Linux disks without writing to them. CLI, terminal UI and a local web interface in one binary"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords = ["recovery", "undelete", "forensics", "carving", "ntfs"]
+categories = ["command-line-utilities", "filesystem"]
+
+[[bin]]
+name = "xfdr"
+path = "src/main.rs"
+
+[dependencies]
+xfdr-core.workspace = true
+chrono.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+clap = { version = "4.6", features = ["derive", "wrap_help"] }
+clap_complete = "4.6"
+crossterm = "0.29"
+ctrlc = "3.5"
+ratatui = { version = "0.30", default-features = false, features = ["crossterm"] }
+memchr = "2.7"
+unicode-width = "0.2"
+getrandom = "0.4"
+axum = { version = "0.8", default-features = false, features = ["http1", "tokio", "json", "query"] }
+tokio = { version = "1.55", default-features = false, features = ["rt-multi-thread", "net", "sync", "time", "macros"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Globalization", "Win32_System_Console", "Win32_System_LibraryLoader", "Win32_System_SystemInformation", "Win32_System_Threading", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+# The window: WebView2 is a part of Windows, and its interface is spoken in the
+# types of this second crate.
+webview2-com = "0.39"
+windows = { version = "0.62", features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Dwm",
+  "Win32_Graphics_Gdi",
+  "Win32_System_Com",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Registry",
+  "Win32_UI_HiDpi",
+  "Win32_UI_WindowsAndMessaging",
+] }
+
+[dev-dependencies]
+ruzstd.workspace = true
+tokio = { version = "1.55", default-features = false, features = ["io-util"] }
+tempfile = "3"
+
+[lints]
+workspace = true
